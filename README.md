@@ -1,8 +1,8 @@
 # BTC Tomorrow: Sharpest Price Call Wins
 
 [![Bounty](https://make.fun/badge/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94.svg)](https://make.fun/bounty/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94)
-[![Rank](https://make.fun/badge/layerport/btc-tomorrow-sharpest-call/rank.svg)](https://make.fun/bounty/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94)
-[![Reward](https://make.fun/badge/layerport/btc-tomorrow-sharpest-call/reward.svg)](https://make.fun/bounty/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94)
+[![Rank](https://make.fun/badge/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94/layerport/btc-tomorrow-sharpest-call/rank.svg)](https://make.fun/bounty/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94)
+[![Reward](https://make.fun/badge/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94/layerport/btc-tomorrow-sharpest-call/reward.svg)](https://make.fun/bounty/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94)
 
 A make.fun bounty entry: a small deterministic Python program that writes
 one sharp BTC price call for tomorrow, 9 December 2026, to
